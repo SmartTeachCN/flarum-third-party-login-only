@@ -1,0 +1,21 @@
+{
+    "name": "v17development/flarum-third-party-login-only",
+    "description": "STCN Core 2 candidate: fail-closed third-party login policy using FoF OAuth",
+    "version": "0.2.0-dev",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "2.0.2",
+        "fof/oauth": "2.0.2"
+    },
+    "autoload": {
+        "psr-4": { "SmartTeachCN\\ThirdPartyLoginOnly\\": "src/" }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Third Party Login Only (STCN candidate)",
+            "category": "feature",
+            "icon": { "name": "fas fa-user-lock", "backgroundColor": "#284879", "color": "#fff" }
+        }
+    }
+}

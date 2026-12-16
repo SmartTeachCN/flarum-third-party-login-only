@@ -1,0 +1,7 @@
+stcn-identity:
+  forum:
+    unavailable: 第三方登录暂不可用，请稍后重试。会员密码登录保持关闭，管理员可使用应急登录。
+fof-oauth:
+  forum:
+    log_in:
+      admin_log_in_link: 管理员应急登录
